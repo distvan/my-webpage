@@ -1,4 +1,258 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="https://www.dobrenteiistvan.hu/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.dobrenteiistvan.hu/" rel="alternate" type="text/html" /><updated>2026-11-29T15:29:14+00:00</updated><id>https://www.dobrenteiistvan.hu/feed.xml</id><title type="html">Döbrentei István</title><subtitle>Döbrentei István oldala</subtitle><entry><title type="html">Triatlon 2023.</title><link href="https://www.dobrenteiistvan.hu/blog/triatlon-2023.html" rel="alternate" type="text/html" title="Triatlon 2023." /><published>2023-12-31T00:00:00+00:00</published><updated>2023-12-31T00:00:00+00:00</updated><id>https://www.dobrenteiistvan.hu/blog/triatlon-2023</id><content type="html" xml:base="https://www.dobrenteiistvan.hu/blog/triatlon-2023.html"><![CDATA[<p>Egy sérülés és a Covid időszak után hívták fel a figyelmem, hogy felnőtt úszás oktatás indul az újonnan épült uszodában, Gödöllőn. Az úszások reggel 6:00 -kor kezdődtek. Régóta szerettem volna megtanulni helyesen úszni, mivel ülőmunkát végzek és gyakran fájt a hátam, ezért 2022 február 1-től kezdve elkezdtem az úszást. Az első alkalmak maradandóak voltak. Az 50m -es medence feléig tudtam kikapálózni és az edzés végét sem bírtam végigcsinálni. Az úszást ennek ellenére nagyon megszerettem és már nehezen tudom nélküle elképzelni az életem. <br />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="https://www.dobrenteiistvan.hu/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.dobrenteiistvan.hu/" rel="alternate" type="text/html" /><updated>2026-12-20T19:13:11+00:00</updated><id>https://www.dobrenteiistvan.hu/feed.xml</id><title type="html">Döbrentei István</title><subtitle>Döbrentei István oldala</subtitle><entry><title type="html">E2 hiba a robotporszívón: mérés, döntés, biztonságos akkucsere</title><link href="https://www.dobrenteiistvan.hu/blog/robotporszivo-e2-hiba-akkucsere/" rel="alternate" type="text/html" title="E2 hiba a robotporszívón: mérés, döntés, biztonságos akkucsere" /><published>2026-12-20T00:00:00+00:00</published><updated>2026-12-20T00:00:00+00:00</updated><id>https://www.dobrenteiistvan.hu/blog/robotporszivo-e2-hiba-akkucsere</id><content type="html" xml:base="https://www.dobrenteiistvan.hu/blog/robotporszivo-e2-hiba-akkucsere/"><![CDATA[<p>Egy ismerősöm 8 éves <strong>Duoro XControl</strong> robotporszívója bekapcsoláskor <strong>E2</strong> hibát írt ki, és nem lehetett feltölteni. A hiba oka egy tönkrement akku volt, a gép most egy kb. 11 000 Ft-os akkuval újra működik.</p>
+
+<p>Ez a cikk nem csak egy akkucseréről szól. Azt mutatom meg benne, <strong>hogyan állok egy hibához</strong>: előbb mérek, és csak akkor rendelek alkatrészt, amikor a hibát már igazoltam. A döntési szabályaimat előre rögzítem, a biztonsági alkatrészeknél pedig elolvasom a dokumentumokat, és megnézem, mit állítanak valójában. Ott is leírom, ahol eltértem a saját szabályomtól, és azt is, mit tanultam belőle.</p>
+
+<blockquote class="alert alert-warning">
+  <p><strong>Biztonsági figyelmeztetés</strong></p>
+
+  <p>A lítiumion-akku sérülten, rövidre zárva vagy rossz töltővel kigyulladhat, és az ilyen tüzet nehéz eloltani. Mélyen lemerült (0 V-os) Li-ion akkut <strong>ne próbálj „feléleszteni”</strong>. Ha nem vagy biztos a dolgodban, vidd szakemberhez. A cikk a saját tapasztalatomat írja le, nem javítási útmutató.</p>
+</blockquote>
+
+<h2 id="a-módszerem-röviden">A módszerem röviden</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Lépés</th>
+      <th>Mit csinálok</th>
+      <th>Ebben az esetben</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1. Tünet és dokumentáció</td>
+      <td>Felírom a tünetet, és elolvasom, mit mond a gyártó</td>
+      <td>E2 hibakód, a gépkönyv szerint töltési hiba</td>
+    </tr>
+    <tr>
+      <td>2. Mérés</td>
+      <td>Számokat gyűjtök, nem találgatok</td>
+      <td>Akku: 0 V, termisztor: 13,3 kΩ</td>
+    </tr>
+    <tr>
+      <td>3. Hipotézis igazolása</td>
+      <td>Rendelés előtt bebizonyítom, hogy az a hiba</td>
+      <td>Labortápos próba: E2 nélkül indul</td>
+    </tr>
+    <tr>
+      <td>4. Megéri-e?</td>
+      <td>Előre rögzített gazdasági szabály szerint döntök</td>
+      <td>Az új ár 40%-a alatt marad</td>
+    </tr>
+    <tr>
+      <td>5. Biztonsági alkatrész</td>
+      <td>Előre rögzítem, milyen dokumentumot fogadok el</td>
+      <td>UN38.3, CE-nyilatkozat, biztonsági adatlap</td>
+    </tr>
+    <tr>
+      <td>6. Átvétel és üzembe helyezés</td>
+      <td>Mérek, összevetek, és felügyelve töltök</td>
+      <td>Feszültség, termisztor, csatlakozó, első töltés</td>
+    </tr>
+    <tr>
+      <td>7. Átadás és dokumentálás</td>
+      <td>Tájékoztatom a tulajdonost, és mindent leírok</td>
+      <td>Írásos tájékoztató, javítási napló</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="a-tünet">A tünet</h2>
+
+<ul>
+  <li>Bekapcsoláskor <strong>E2</strong> hibakód</li>
+  <li>A gép nem töltődik</li>
+  <li>8 éves, garancián kívüli készülék</li>
+</ul>
+
+<p>A gépkönyv az E2-t töltési hibaként írja le, és azt javasolja, hogy ellenőrizzük a főkapcsolót. A főkapcsoló be volt kapcsolva. A gépkönyvben van egy másik fontos mondat is: a gépet <strong>nem szabad lemerült állapotban, bekapcsolt főkapcsolóval hagyni</strong>, mert az akku visszafordíthatatlanul károsodik. A gép ilyenkor is fogyaszt, és a Li-ion cellákat a biztonságos határ alá merítheti. Mivel a főkapcsoló bekapcsolt állásban volt, amikor megkaptam a gépet, feltételezem, hogy ez volt a hiba oka. Biztosan nem tudom, mert azt nem tudom, mennyi ideig állt így, és egy 8 éves akkunál az öregedés önmagában is elég lehetett.</p>
+
+<h2 id="hibakeresés-előbb-mérés-aztán-alkatrész">Hibakeresés: előbb mérés, aztán alkatrész</h2>
+
+<p><strong>1. Az akku feszültsége.</strong> Kiszerelt akkun, multiméterrel: <strong>kb. 0 V</strong>. Ez egy 4 cellás (4S) Li-ion pakk: névlegesen 14,4 V, teljesen feltöltve 16,8 V, a kisütési határa kb. 12 V. A 0 V azt jelenti, hogy vagy a védőáramkör kapcsolt le, vagy a cellák mentek tönkre. Egyik esetben sem érdemes tovább használni.</p>
+
+<p><img src="/assets/images/javitas/J-001_regi_akku_pakk.jpg" alt="A régi, 0 V-os akkupakk" width="300" /></p>
+
+<p><strong>2. Az akku nélkül.</strong> Akku nélkül, a töltőállomásra téve a gép <strong>más hibakódot</strong> adott (E6). Ebből látszott, hogy a vezérlőpanel él, és a hiba az akku körül van.</p>
+
+<p><strong>3. A hőérzékelő.</strong> A csatlakozó 4 eres: piros (+), fekete (−) és két sárga. A két sárga között <strong>13,3 kΩ</strong>-ot mértem szobahőmérsékleten, ez egy 10 kΩ-os NTC termisztorra utal. A sárga erek és a cellák között nem volt kapcsolat, a termisztor tehát galvanikusan független a celláktól. Ez a következő lépésnél fontos volt.</p>
+
+<p><img src="/assets/images/javitas/J-001_akku_csatlakozo.jpg" alt="Az akku 4 eres csatlakozója" width="300" /></p>
+
+<p><strong>4. A hipotézis igazolása labortáppal, alkatrészrendelés előtt.</strong> A mérések alapján az akkura gyanakodtam, de egy gyanú még nem bizonyíték. Mielőtt akkut rendeltem volna, meg akartam győződni róla, hogy tényleg csak az akku a hibás. A régi akku csatlakozójából tesztadaptert készítettem: a pirosat és a feketét elvágtam, a cellák felőli végüket azonnal leszigeteltem, a termisztor ereit érintetlenül hagytam. Így a gép „látta” a saját hőérzékelőjét, a tápot pedig a labortáp adta, <strong>14,8 V</strong>-on, áramkorláttal.</p>
+
+<p>Az eredmény: a gép elindult, <strong>E2 nem jött</strong>. Ehelyett ezt írta ki: „helyezd a padlóra”, és <strong>E13</strong>-at adott, mert a kerekei a levegőben lógtak. A padlóra téve ez eltűnt, és a gép üzemkész lett. <strong>A hiba tehát az akku volt</strong>, és ezt már rendelés előtt tudtam.</p>
+
+<blockquote class="alert alert-info">
+  <p><strong>Labortápos próbánál</strong></p>
+
+  <p>A gép ilyenkor <strong>ne kerüljön a töltőállomásra</strong>, mert a töltő visszatáplálhat a labortápba. A feszültség maradjon a névleges tartományban (itt 14,4–15 V), és az áramkorlátot fokozatosan emeld.</p>
+</blockquote>
+
+<h2 id="megéri-e-megjavítani">Megéri-e megjavítani?</h2>
+
+<p>A saját szabályom: a javítás teljes költsége (alkatrész és ráfordított idő) legfeljebb <strong>az új ár 40%-a</strong> lehet. Ezt még az alkatrészkeresés előtt rögzítettem, hogy ne az alkalmi ár döntsön.</p>
+
+<p>Eleinte a legolcsóbb, 30–45 ezer forintos robotporszívókhoz hasonlítottam, és úgy nem jött ki. Ez hiba volt. <strong>Azonos kategóriájú utódmodellel kell összevetni.</strong> A márka mai, hasonló tudású gépei kb. <strong>168 000 Ft</strong>-ba kerülnek, a 40%-os határ így 67 200 Ft. A márka saját tartalék akkuja 30 100 Ft volt, az utángyártott, amit végül beépítettem, <strong>10 990 Ft</strong> szállítással. Bőven megérte.</p>
+
+<h2 id="az-akku-beszerzése-ahol-az-előírások-számítanak">Az akku beszerzése: ahol az előírások számítanak</h2>
+
+<p>A Li-ion akku <strong>biztonsági alkatrész</strong>. Az alapelvem az volt, hogy ilyenből csak gyári vagy igazoltan bevizsgált darabot építek be. A gépet egy ismerősömnek, szívességből, díj nélkül javítottam meg, de ha egy ismeretlen minőségű akku kigyullad, azért akkor is én vagyok a felelős.</p>
+
+<p>Rendelés előtt rögzítettem, mit kérek egy akkuhoz, és mi a minimum:</p>
+<ul>
+  <li><strong>UN38.3</strong> tesztösszefoglaló: a Li-ion akkuk szállítási biztonsági vizsgálata, nyolc próbával (rázás, ütés, rövidzár, túltöltés stb.). <strong>Kötelező.</strong></li>
+  <li><strong>CE megfelelőségi nyilatkozat</strong>: a gyártó nyilatkozata arról, hogy a termék megfelel az uniós előírásoknak. <strong>Kötelező.</strong></li>
+  <li><strong>Biztonsági adatlap (SDS)</strong>: kezelés, tárolás, tűzoltás. <strong>Kötelező.</strong></li>
+  <li><strong>IEC 62133-2</strong> tanúsítvány: a hordozható Li-ion akkuk biztonsági szabványa. Jó, ha van, de nem tettem kötelezővé.</li>
+</ul>
+
+<p>Amit kaptam:</p>
+
+<ol>
+  <li><strong>A márka saját tartalék akkuja</strong> (30 100 Ft). A forgalmazó készségesen válaszolt: kompatibilis, 6 hónap garancia jár rá. <strong>Tanúsítványt viszont nem tudtak küldeni.</strong> Arra sem kaptam egyértelmű választ, hogy gyári alkatrész-e. Ezért nem vettem meg.</li>
+  <li><strong>Egy ismert utángyártó, a Cameron Sino akkuja</strong> (CS-RBD210VX). Nyilvánosan letölthető tanúsítványt nem találtam hozzá. A gyártó weboldalán a minőségi tanúsítványoknál „No Data” állt. A forgalmazónak és a gyártónak írt leveleimre egy héten belül nem jött válasz.</li>
+</ol>
+
+<h3 id="ahol-eltértem-a-saját-szabályomtól">Ahol eltértem a saját szabályomtól</h3>
+
+<p>Egy hét levelezés után úgy gondoltam, hogy <strong>egy ilyen régebbi géphez papírt valószínűleg sehonnan nem kapok.</strong> (Tévedtem, lásd lent.) Ekkor tudatosan lazítottam a saját szabályomon, de nem ellenőrzés nélkül. A hiányzó papírt <strong>átvételi ellenőrzéssel</strong> akartam pótolni:</p>
+<ul>
+  <li>a gyártó hamisítás elleni (ACS) kódját beírom a gyártó ellenőrző oldalán, hogy eredeti termék-e;</li>
+  <li>a címkének, a típusszámnak és a vonalkódnak egyeznie kell;</li>
+  <li>a csatlakozónak egyeznie kell a régivel;</li>
+  <li>ha bármelyik nem stimmel: nem építem be, és élek a 14 napos elállással.</li>
+</ul>
+
+<p>Átvételkor ezt kiegészítettem mérésekkel (nyugalmi feszültség, termisztor, érsorrend) és felügyelt első töltéssel.</p>
+
+<p><strong>Átvételkor:</strong></p>
+<ul>
+  <li>A doboz és a címke rendben volt: Cameron Sino logó, a jó típusszám, egyező vonalkód (EAN), CE jelölés. A címke egy kínai Li-ion biztonsági szabványt is megnevez (GB 31241-2022).</li>
+  <li><strong>Az ACS címkét nem találtam</strong>, sem a dobozon, sem az akkun, így az eredetiséget nem tudtam ellenőrizni. A dobozon lévő QR-matrica a forgalmazó saját követőkódja volt.</li>
+  <li>A címkén gyártóként egy másik, sencseni cég neve áll. Ez nem feltétlenül jelent hibát, de <strong>igazolni nem tudtam</strong>, miért egy másik cég neve szerepel.</li>
+</ul>
+
+<p><img src="/assets/images/javitas/J-001_uj_akku_cimke.jpg" alt="Az új akku címkéje" width="300" /></p>
+
+<p>Az ACS-ellenőrzés tehát elmaradt, a saját feltételem szerint vissza kellett volna küldenem. Minden mérhető adat viszont stimmelt (lásd lent), ezért <strong>másodszor is eltértem a szabályomtól, és beépítettem.</strong> A kockázatot tudatosan vállaltam, és a használat oldaláról is csökkentettem (lásd: „Amit a tulajdonosnak átadtam”). Ezt nem szépítem: visszatekintve a türelem lett volna a jobb döntés, mert a dokumentumok egy héttel később megjöttek.</p>
+
+<p><strong>Egy fontos különbség: az, hogy valami „nem igazolható”, nem jelenti azt, hogy „hamis”.</strong> Az akkun semmi nem utalt hamisítványra. Akkor egyszerűen nem volt a kezemben olyan papír, amivel igazolni tudtam volna.</p>
+
+<h2 id="két-héttel-később-megjöttek-a-papírok">Két héttel később: megjöttek a papírok</h2>
+
+<p>Egy héttel a beépítés után, 14 nappal az első levelem után a forgalmazó (Volterino) mégis elküldte mindhárom dokumentumot. Mindegyik a Cameron Sino nevén szól, és kifejezetten erre a típusra. Ez jó hír, de nem elég kipipálni, hogy megjöttek. El kell olvasni, mit állítanak:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Dokumentum</th>
+      <th>Mit állít</th>
+      <th>Mennyit ér</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>UN38.3 tesztösszefoglaló</strong></td>
+      <td>A CS-RBD210VX típus mind a nyolc szállítási biztonsági próbán (magasság, hő, rázás, ütés, külső rövidzár, összenyomás, túltöltés, kényszerkisütés) átment. Adatok: 14,4 V, 2600 mAh, 260 g, 68,8 × 37,2 × 37 mm.</td>
+      <td><strong>A legerősebb.</strong> Típusra szól, és a mintafotón pontosan az én pakkom látszik: ugyanaz a csatlakozó, ugyanazok az ér-színek. Gyengesége, hogy a gyártó <strong>saját laborja</strong> vizsgálta, így kívülről nem ellenőrizhető.</td>
+    </tr>
+    <tr>
+      <td><strong>CE megfelelőségi nyilatkozat</strong></td>
+      <td>Az akku megfelel az uniós előírásoknak.</td>
+      <td><strong>Gyenge.</strong> Csak elektromágneses zavarvédelmi (EMC) szabványokat sorol fel, akkubiztonságit (IEC 62133-2) egyet sem. Az EMC-irányelvet általános termékbiztonsági irányelvnek nevezi, és egy már felváltott elemirányelvre hivatkozik. Sablonnak tűnik.</td>
+    </tr>
+    <tr>
+      <td><strong>Biztonsági adatlap (MSDS)</strong></td>
+      <td>Kezelés, tárolás, tűzoltás, szállítási besorolás (UN3480).</td>
+      <td>Általános Li-ion adatlap a típus nevével. Akkuhoz ennyi elég.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>IEC 62133-2 tanúsítvány nem jött, és arra sem kaptam magyarázatot, miért egy másik cég neve áll gyártóként a címkén.</p>
+
+<p>A mérlegelés így alakult: az előre rögzített minimum (UN38.3, CE-nyilatkozat, biztonsági adatlap) <strong>formailag teljesült</strong>, ha késve is. Tartalmilag igazán az UN38.3 számít. A CE-nyilatkozatból annyit tanultam, hogy <strong>attól, hogy egy papír megvan, még nem bizonyít semmit.</strong> El kell olvasni, mit állít, és mit nem.</p>
+
+<h2 id="mérések-beépítés-előtt-és-után">Mérések beépítés előtt és után</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Mit</th>
+      <th>Eredmény</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nyugalmi feszültség érkezéskor</td>
+      <td><strong>15,76 V</strong> (kb. 3,94 V/cella, ép pakk)</td>
+    </tr>
+    <tr>
+      <td>Termisztor (a két fehér ér között; a régin sárga volt)</td>
+      <td><strong>13 kΩ</strong>, egyezik a régivel</td>
+    </tr>
+    <tr>
+      <td>Csatlakozó és érsorrend</td>
+      <td>egyezik a régivel</td>
+    </tr>
+    <tr>
+      <td>Első töltés (kb. 80%-ról)</td>
+      <td><strong>kb. 125 perc</strong>, a gép kiírta, hogy „FULL”, nem melegedett</td>
+    </tr>
+    <tr>
+      <td>Feszültség teljes töltés után</td>
+      <td><strong>16,67 V</strong> (kb. 4,17 V/cella, a 4,2 V-os maximum alatt)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Az első töltést végig felügyeltem, és időnként megtapintottam a gépet. A teljes töltés utáni feszültség azt mutatja, hogy a töltőállomás nem tölti túl az új akkut.</p>
+
+<h2 id="amit-a-tulajdonosnak-átadtam">Amit a tulajdonosnak átadtam</h2>
+
+<p>Egy tanúsítvány a típusra szól, nem az adott példányra, és nem véd a helytelen használat ellen. Ezért a kockázatot a <strong>használat oldaláról</strong> is csökkenteni akartam. A gép mellé egyoldalas, írásos tájékoztatót adtam, és szóban is végigmentünk rajta:</p>
+<ul>
+  <li>az első hetekben csak felügyelet mellett töltse, éjszaka ne;</li>
+  <li>a töltőállomás éghetetlen felületen legyen, függönytől és dobozoktól távol;</li>
+  <li>csak a gyári töltőállomást használja;</li>
+  <li><strong>vészjelek:</strong> püffedés, a szokásosnál nagyobb hő, szag, hirtelen rövid működési idő. Ilyenkor ki kell húzni a töltőt, és nem szabad tovább használni;</li>
+  <li>ha hosszabb ideig nem használja: félig feltöltött akku, kikapcsolt főkapcsoló, és a gép ne maradjon a töltőn.</li>
+</ul>
+
+<h2 id="tanulságok">Tanulságok</h2>
+
+<ol>
+  <li><strong>Előbb mérés, aztán alkatrész.</strong> A labortápos próba a régi akku termisztorával rendelés előtt bizonyította, hogy az akku a hibás.</li>
+  <li><strong>A döntési szabályt előre rögzítsd.</strong> A 40%-os határ és az azonos kategóriájú utódmodell ára alapján egyértelmű volt, hogy megéri.</li>
+  <li><strong>A dokumentumokat rendelés előtt tisztázd</strong>, és döntsd el előre, mit fogadsz el, ha nem kapod meg őket. És légy türelmes: nálam a papírok 14 nap után jöttek meg, csak addigra már beépítettem az akkut.</li>
+  <li><strong>Olvasd el a papírt, ne csak pipáld ki.</strong> Az UN38.3 összefoglaló típusra szóló, érdemi dokumentum volt. A CE-nyilatkozat akkubiztonsági szabványt meg sem említett.</li>
+  <li><strong>Az, hogy valami nem igazolható, nem jelenti, hogy hamis.</strong> Érdemes a kettőt külön kezelni, a cikkben és a döntésben is.</li>
+  <li><strong>Ha eltérsz a szabálytól, pótold mérhető feltételekkel.</strong> A tényleges kockázatcsökkentés a mérés, a felügyelt első töltés és a tulajdonos tájékoztatása volt, nem (csak) a papír.</li>
+  <li>A gépkönyvből: <strong>ne hagyd lemerülve, bekapcsolt főkapcsolóval</strong> a robotporszívót. A gép ilyenkor is fogyaszt, és mélyen lemerítheti az akkut. Az eredeti akkut feltételezésem szerint ez tette tönkre.</li>
+</ol>
+
+<h2 id="eredmény">Eredmény</h2>
+
+<ul>
+  <li><strong>Javítva</strong> · alkatrész: 10 990 Ft · a gép felismeri az új akkut, tölt, és nincs E2 hiba</li>
+  <li>A gépet átadtam, a tulajdonos <strong>boldog, és örömmel használja</strong></li>
+  <li>Ráfordított idő: hibakeresés kb. 1 óra, javítás kb. 1 óra (a beszerzés körüli levelezés nélkül)</li>
+</ul>
+
+<p>Egy 8 éves gép így egy 11 000 forintos alkatrésszel kapott új életet, ahelyett, hogy elektronikai hulladék lett volna belőle. A cikk nagy része mégis arról szól, mennyi munka egy biztonsági alkatrész mögé nézni. Szerintem ez a rész a fontosabb.</p>
+
+<hr />
+
+<h3 id="miért-írom-le-ezt">Miért írom le ezt?</h3>
+
+<p>Szoftverfejlesztőként dolgozom, több mint 20 éve. Mellette hobbiból villanyszerelőnek tanulok (épületvillamossági szakirány), a vizsgám várhatóan 2027 májusában lesz. Javítást nem vállalok, sem szolgáltatásként, sem hobbiként. Ezt a gépet egy ismerősömnek, szívességből javítottam meg, és mivel a hibakeresés jól dokumentálható volt, hasznosnak tartottam megosztani.</p>
+
+<p>Ennél a javításnál egy szabályt tartottam fontosnak: <strong>a készüléket nem alakítottam át.</strong> Nem változtattam a kapcsolásán, a felépítésén vagy a működésén, és semmilyen védelmet nem iktattam ki. Csak a meghibásodott alkatrészt cseréltem le egy azonos paraméterű, kompatibilis darabra, hogy a gép úgy működjön, ahogy a gyártó megtervezte. Ha a hibát csak átalakítással lehetett volna megjavítani, nem vállaltam volna. Egy átalakított készülék már nem a tervezett módon működik, és a biztonságáért sem lehet kezeskedni.</p>
+
+<p>Az új akku feszültsége, csatlakozója és hőérzékelője megegyezik az eredetiével, magán a gépen semmit nem módosítottam. A labortápos próbához a tesztadaptert a régi, már tönkrement akkuból készítettem, nem a gépből.</p>
+
+<p>A fejlesztői munkából hozom a rendszerszemléletet: előbb megértem, hogyan működik az egész, és csak utána nyúlok bele. Ezt a javítást is ebben a szerkezetben dokumentáltam: tünet, mérés, döntés, ellenőrzés, tanulság. Előbb mérek, aztán avatkozom be, az előírásokat pedig elolvasom, nem csak kipipálom.</p>]]></content><author><name>Döbrentei István</name></author><category term="javítás" /><category term="cikk" /><category term="javitas" /><summary type="html"><![CDATA[Egy 8 éves Duoro XControl robotporszívó E2 hibája lépésről lépésre: mérés, a hiba igazolása labortáppal, előre rögzített döntési szabályok, és mit ér egy utángyártott Li-ion akku tanúsítványa.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.dobrenteiistvan.hu/assets/images/javitas/J-001_fejlec.jpg" /><media:content medium="image" url="https://www.dobrenteiistvan.hu/assets/images/javitas/J-001_fejlec.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Triatlon 2023.</title><link href="https://www.dobrenteiistvan.hu/blog/triatlon-2023.html" rel="alternate" type="text/html" title="Triatlon 2023." /><published>2023-12-31T00:00:00+00:00</published><updated>2023-12-31T00:00:00+00:00</updated><id>https://www.dobrenteiistvan.hu/blog/triatlon-2023</id><content type="html" xml:base="https://www.dobrenteiistvan.hu/blog/triatlon-2023.html"><![CDATA[<p>Egy sérülés és a Covid időszak után hívták fel a figyelmem, hogy felnőtt úszás oktatás indul az újonnan épült uszodában, Gödöllőn. Az úszások reggel 6:00 -kor kezdődtek. Régóta szerettem volna megtanulni helyesen úszni, mivel ülőmunkát végzek és gyakran fájt a hátam, ezért 2022 február 1-től kezdve elkezdtem az úszást. Az első alkalmak maradandóak voltak. Az 50m -es medence feléig tudtam kikapálózni és az edzés végét sem bírtam végigcsinálni. Az úszást ennek ellenére nagyon megszerettem és már nehezen tudom nélküle elképzelni az életem. <br />
 2023 január 1-től az újonnan alakult Mate-Geac Triatlon szakosztály (vezető: Hadházi Máté) tagja lettem. A megalakulást követően a Mátraházi Edzőtáborban töltöttünk el egy szintén emlékezetes 1 hetet. A nyíltvízi úszásokra a Lupa Beachen, illetve a domonyvölgyi D-Beachen készültünk. Ezt követően tavasszal részt vettem az első triatlon versenyemen Veszprémben, majd Balassagyarmaton, ahol a Sprint távokon indultam (750m úszás, 20km kerékpár, 5km futás). Szintén ebben az évben próbáltam ki magam először Abonyban és Veresegyházon, az Aquatlon (1km úszás, 5km futás) és Ajkán a Duatlon (5km futás, 20km kerékpár, 2.5km futás) versenyeken is. Az évet a Művészetek házában zártuk, ahol a “Legszorgalmasabb 2023 különdíj” elnevezésű kupát vehettem át.
 Ezúton köszönöm a triatlon szakosztály segítségét, rendkívül sokat fejlődtem nagyszerű hangulatban, kitűnő sporttársakkal.</p>]]></content><author><name>Döbrentei István</name></author><category term="triatlon" /><summary type="html"><![CDATA[Egy sérülés és a Covid időszak után hívták fel a figyelmem, hogy felnőtt úszás oktatás indul az újonnan épült uszodában, Gödöllőn. Az úszások reggel 6:00 -kor kezdődtek. Régóta szerettem volna megtanulni helyesen úszni, mivel ülőmunkát végzek és gyakran fájt a hátam, ezért 2022 február 1-től kezdve elkezdtem az úszást. Az első alkalmak maradandóak voltak. Az 50m -es medence feléig tudtam kikapálózni és az edzés végét sem bírtam végigcsinálni. Az úszást ennek ellenére nagyon megszerettem és már nehezen tudom nélküle elképzelni az életem. 2023 január 1-től az újonnan alakult Mate-Geac Triatlon szakosztály (vezető: Hadházi Máté) tagja lettem. A megalakulást követően a Mátraházi Edzőtáborban töltöttünk el egy szintén emlékezetes 1 hetet. A nyíltvízi úszásokra a Lupa Beachen, illetve a domonyvölgyi D-Beachen készültünk. Ezt követően tavasszal részt vettem az első triatlon versenyemen Veszprémben, majd Balassagyarmaton, ahol a Sprint távokon indultam (750m úszás, 20km kerékpár, 5km futás). Szintén ebben az évben próbáltam ki magam először Abonyban és Veresegyházon, az Aquatlon (1km úszás, 5km futás) és Ajkán a Duatlon (5km futás, 20km kerékpár, 2.5km futás) versenyeken is. Az évet a Művészetek házában zártuk, ahol a “Legszorgalmasabb 2023 különdíj” elnevezésű kupát vehettem át. Ezúton köszönöm a triatlon szakosztály segítségét, rendkívül sokat fejlődtem nagyszerű hangulatban, kitűnő sporttársakkal.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.dobrenteiistvan.hu/assets/images/triatlon/triatlon-geac-2023.jpg" /><media:content medium="image" url="https://www.dobrenteiistvan.hu/assets/images/triatlon/triatlon-geac-2023.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Isaszegi Csata Futás 2015.</title><link href="https://www.dobrenteiistvan.hu/blog/isaszegi-csata-futas-2015.html" rel="alternate" type="text/html" title="Isaszegi Csata Futás 2015." /><published>2015-04-06T00:00:00+00:00</published><updated>2015-04-06T00:00:00+00:00</updated><id>https://www.dobrenteiistvan.hu/blog/isaszegi-csata-futas-2015</id><content type="html" xml:base="https://www.dobrenteiistvan.hu/blog/isaszegi-csata-futas-2015.html"><![CDATA[<p>Az idei Isaszegi Csata Futás (terep kocogás) is a Spar parkolóból indult. Ezúttal egy isaszegi lakossal és a megrendezésre kerülő emlékcsata egyik résztvevőjével, demonstrátorával együtt. Köszönöm Verhás Istvánnak a csata körutat, a helyszínek bemutatását, a beszélgetést és az idegenvezetést, óriási öröm és élmény volt számomra. A parkolóból az erdőbe befutva részben a tankúton az arborétum mellett haladtunk egészen Isaszegig. A régi kis utcákon keresztül a Képesfa emlékműig mentünk, ahol megpihentünk, akár csak Kalmár Károly isaszegi honvédkapitány is tette a történet szerint. Az emlékmű széles körű összefogással létesült és feltűnő volt, hogy ezt a helyet eddig nem firkálták össze, nem döntötték le és nem rongálták meg, jó volt itt megpihenni. Innen a zöld jelzésen a temetőn át vezető keresztútra tértünk rá, ahol a domb tetején szintén megpihentünk. A kilátás és az élmény különleges volt, amit egyszerűen át kell élni. Az erdei úton keresztül a csata dombra érkeztünk, ahol a megújult emlékművet nézhettük meg. A táblákat és a szobrot tavaly felújították, illetve a környező, a dombon növő fákat kivágták, amit nem nagyon értettünk, hiszen senkinek nem volt útjában. A domb alatti füves területen rendezik minden évben április 6-án a csata rekonstruált változatát. A dombon a kilátást csodálva és egy képzeletbeli időutazásban elmélyedve eleredt egy kicsit az eső. Javasoltam, hogy most a Szentgyörgy pusztán található emlékművet hagyjuk ki és így az irányt a Király út felé vettük, ahonnan már egyenes út vezetett vissza a kiindulási ponthoz, Gödöllőre. Jövőre persze, hogy szeretném megismételni és akinek van kedve szintén csatlakozhat a történelmi megemlékező futáshoz.</p>]]></content><author><name>Döbrentei István</name></author><category term="futás" /><summary type="html"><![CDATA[Az idei Isaszegi Csata Futás (terep kocogás) is a Spar parkolóból indult. Ezúttal egy isaszegi lakossal és a megrendezésre kerülő emlékcsata egyik résztvevőjével, demonstrátorával együtt. Köszönöm Verhás Istvánnak a csata körutat, a helyszínek bemutatását, a beszélgetést és az idegenvezetést, óriási öröm és élmény volt számomra. A parkolóból az erdőbe befutva részben a tankúton az arborétum mellett haladtunk egészen Isaszegig. A régi kis utcákon keresztül a Képesfa emlékműig mentünk, ahol megpihentünk, akár csak Kalmár Károly isaszegi honvédkapitány is tette a történet szerint. Az emlékmű széles körű összefogással létesült és feltűnő volt, hogy ezt a helyet eddig nem firkálták össze, nem döntötték le és nem rongálták meg, jó volt itt megpihenni. Innen a zöld jelzésen a temetőn át vezető keresztútra tértünk rá, ahol a domb tetején szintén megpihentünk. A kilátás és az élmény különleges volt, amit egyszerűen át kell élni. Az erdei úton keresztül a csata dombra érkeztünk, ahol a megújult emlékművet nézhettük meg. A táblákat és a szobrot tavaly felújították, illetve a környező, a dombon növő fákat kivágták, amit nem nagyon értettünk, hiszen senkinek nem volt útjában. A domb alatti füves területen rendezik minden évben április 6-án a csata rekonstruált változatát. A dombon a kilátást csodálva és egy képzeletbeli időutazásban elmélyedve eleredt egy kicsit az eső. Javasoltam, hogy most a Szentgyörgy pusztán található emlékművet hagyjuk ki és így az irányt a Király út felé vettük, ahonnan már egyenes út vezetett vissza a kiindulási ponthoz, Gödöllőre. Jövőre persze, hogy szeretném megismételni és akinek van kedve szintén csatlakozhat a történelmi megemlékező futáshoz.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.dobrenteiistvan.hu/assets/images/futas/isaszegi_csata_futas_2015.jpg" /><media:content medium="image" url="https://www.dobrenteiistvan.hu/assets/images/futas/isaszegi_csata_futas_2015.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Isaszegi Csata Futás 2014.</title><link href="https://www.dobrenteiistvan.hu/blog/isaszegi-csata-futas-2014.html" rel="alternate" type="text/html" title="Isaszegi Csata Futás 2014." /><published>2014-04-06T00:00:00+00:00</published><updated>2014-04-06T00:00:00+00:00</updated><id>https://www.dobrenteiistvan.hu/blog/isaszegi-csata-futas-2014</id><content type="html" xml:base="https://www.dobrenteiistvan.hu/blog/isaszegi-csata-futas-2014.html"><![CDATA[<p>Tavaly elhatároztam, hogy elmegyek egy kicsit futni az erdőbe. Mentem a lábam után és Isaszegig jutottam. A visszafelé vezető utat keresve rátaláltam egy emlékműre a mezőn, akkor tudtam meg, hogy Szentgyörgypusztán járok. A zöld keresztet követve egy darabig mentem, majd az erdőben rátaláltam a Királyok útjára. Közben persze sokat kavarogtam az erdő közepén. Akkor nincs nagy baj, ha be tudod tájolni merre fekszik Dány, Valkó, Isaszeg és Gödöllő. Hazatérve rátaláltam egy video összeállításra a neten, ami az egykori csata animációs változata. Ez annyira megtetszett, hogy elhatároztam jövőre április 6-án körbefutom az elképzelt csatateret.</p>
 
@@ -41,6 +295,4 @@ Urak: 1. Beda Szabolcs, 2. Kiss Gyula, 3. Varga István részére.</p>
 
 <p>Pontban kilenckor megérkezett a speciális mentők mikrobusza, amiből kiszáltak a csapattársak. Rövid fényképezkedés és üdvözlés után megkezdtük a 2. napi futást Ónod felé. Eredetileg Gödöllőig terveztem de nem bírtam abbahagyni, úgy éreztem még mennem kell. Számos frissitő és további útközben becsatlakozott futóval Aszód határáig bírtam, ami részemről egy PB, ha a távolságot nézzük(23,6 km). Életem egyik leghosszabb és leghasznosabb futása volt ez. Sztán István ezredes úr, Aszód polgármestere már várt bennünket, és hála önzetlen segítőkészségének eljutottam a pályaudvarra, ahonnan visszavonatoztam Gödöllőre.</p>
 
-<p>Nagyon jó volt látni és átélni, hogy egy cél érdekében összefogást tapasztaltam. Úgy gondolom, hogy ez egy példaértékű kezdeményezés volt. Sajnos kevés visszhanggal. Sok sikert kívánok és remélem, hogy lesz még folytatása a jövőben is, továbbá, hogy az érintett polgármesterek mindegyike a jövöben legalább egy válaszlevéllel részvétüket és támogatásukat fejezik ki az esemény iránt. Köszönöm, hogy veletek futhattam!</p>]]></content><author><name>Döbrentei István</name></author><category term="futás" /><summary type="html"><![CDATA[2010 augusztus 14-én 9:00 órakkor Kistarcsánál csatlakoztam be a Lajkó Csaba vezette Székesfehérvár-Ónod az árvízkárosultak megsegítésére indított jótékonysági futáshoz. Előbb érkeztem, mint 9 óra és a polgármesteri hivatal előtt várakoztam. Egy kicsit csodálkoztam, hogy senki sincs rajtam kívül. Főleg, hogy utólag tudtam meg, hogy minden a futást érintő helyiség polgármeseterét külön értesítették az eseményről. A helyi atlétatrikóba öltözött emberek néha megzavartak, azt hittem futni jöttek. Majd később már megszoktam, csak a helybeliek a reggeli folyékony betevőjükért jöttek-mentek, amolyan “népviseletben”.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.dobrenteiistvan.hu/assets/images/futas/futas_az_arvizkarosultakert.jpg" /><media:content medium="image" url="https://www.dobrenteiistvan.hu/assets/images/futas/futas_az_arvizkarosultakert.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Az első Kékes csúcsfutásom</title><link href="https://www.dobrenteiistvan.hu/blog/az-elso-kekes-csucsfutasom.html" rel="alternate" type="text/html" title="Az első Kékes csúcsfutásom" /><published>2010-06-13T00:00:00+00:00</published><updated>2010-06-13T00:00:00+00:00</updated><id>https://www.dobrenteiistvan.hu/blog/az-elso-kekes-csucsfutasom</id><content type="html" xml:base="https://www.dobrenteiistvan.hu/blog/az-elso-kekes-csucsfutasom.html"><![CDATA[<p>2010 június 12-én a BSI rendezésében ismét sor került a Kékes Csúcsfutásra. Idén a 13. alkalommal. Mindig is vonzottak a dombok, hegyi szakaszok de számomra ez az alkalom volt az első hegyvidéknek nevezhető 11,6 km es futás. Az időjárás különös kihívás elé állított, ugyanis hőségriadót rendeltek el. A startkor a hőmérséklet 35 fok, a teljes táv szintemelkedése pedig 671m volt. Az emelkedős rajt utáni 1 km -en éreztem, hogy ez egy komolyabb kihívás lesz. Az 5. km után már átállatam a helyi viszonyokhoz, és ez így ment a 8. km -ig. Az utolsó 2 km ajándéka a végig árnyékos út, cserébe jutott egy “kis” emelkedő, ez volt a legnehezebb szakasz. Aki ismeri a kékestetői sípályát, az tudhatja… Az időeredményem a tervezettnek megfelelően alakult. Jövőre ezt tekintem alapnak, amit szeretnék megjavítani. A hegyi futástól azt várom, hogy sík terepen a teljesítményem is javuljon. Ezt majd meglátjuk a hendikep szigeti futáson július 3-án.</p>
-
-<p>Egy biztos, jövőre is részt veszek az eseményen, mert feledhetetlen élményt nyújtott. Ki kell emelnem, hogy nem sikerülhetett volna, ha nincs a remek szervezés: Vízpótlás, iso ital, banán, szőlőcukor, locsolóautó, locsoló kapu, slagos locsolás, bíztatás, folyamatos vízellátás és a remek hangulat. Ismételt köszönet érte a BSI rendezőségének!</p>]]></content><author><name>Döbrentei István</name></author><category term="futás" /><summary type="html"><![CDATA[2010 június 12-én a BSI rendezésében ismét sor került a Kékes Csúcsfutásra. Idén a 13. alkalommal. Mindig is vonzottak a dombok, hegyi szakaszok de számomra ez az alkalom volt az első hegyvidéknek nevezhető 11,6 km es futás. Az időjárás különös kihívás elé állított, ugyanis hőségriadót rendeltek el. A startkor a hőmérséklet 35 fok, a teljes táv szintemelkedése pedig 671m volt. Az emelkedős rajt utáni 1 km -en éreztem, hogy ez egy komolyabb kihívás lesz. Az 5. km után már átállatam a helyi viszonyokhoz, és ez így ment a 8. km -ig. Az utolsó 2 km ajándéka a végig árnyékos út, cserébe jutott egy “kis” emelkedő, ez volt a legnehezebb szakasz. Aki ismeri a kékestetői sípályát, az tudhatja… Az időeredményem a tervezettnek megfelelően alakult. Jövőre ezt tekintem alapnak, amit szeretnék megjavítani. A hegyi futástól azt várom, hogy sík terepen a teljesítményem is javuljon. Ezt majd meglátjuk a hendikep szigeti futáson július 3-án.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.dobrenteiistvan.hu/assets/images/futas/13_kekes_csucsfutas.jpg" /><media:content medium="image" url="https://www.dobrenteiistvan.hu/assets/images/futas/13_kekes_csucsfutas.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>Nagyon jó volt látni és átélni, hogy egy cél érdekében összefogást tapasztaltam. Úgy gondolom, hogy ez egy példaértékű kezdeményezés volt. Sajnos kevés visszhanggal. Sok sikert kívánok és remélem, hogy lesz még folytatása a jövőben is, továbbá, hogy az érintett polgármesterek mindegyike a jövöben legalább egy válaszlevéllel részvétüket és támogatásukat fejezik ki az esemény iránt. Köszönöm, hogy veletek futhattam!</p>]]></content><author><name>Döbrentei István</name></author><category term="futás" /><summary type="html"><![CDATA[2010 augusztus 14-én 9:00 órakkor Kistarcsánál csatlakoztam be a Lajkó Csaba vezette Székesfehérvár-Ónod az árvízkárosultak megsegítésére indított jótékonysági futáshoz. Előbb érkeztem, mint 9 óra és a polgármesteri hivatal előtt várakoztam. Egy kicsit csodálkoztam, hogy senki sincs rajtam kívül. Főleg, hogy utólag tudtam meg, hogy minden a futást érintő helyiség polgármeseterét külön értesítették az eseményről. A helyi atlétatrikóba öltözött emberek néha megzavartak, azt hittem futni jöttek. Majd később már megszoktam, csak a helybeliek a reggeli folyékony betevőjükért jöttek-mentek, amolyan “népviseletben”.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://www.dobrenteiistvan.hu/assets/images/futas/futas_az_arvizkarosultakert.jpg" /><media:content medium="image" url="https://www.dobrenteiistvan.hu/assets/images/futas/futas_az_arvizkarosultakert.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
